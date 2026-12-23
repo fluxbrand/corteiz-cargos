@@ -6,3 +6,7 @@ https://yvlmerch.com/
 https://yvlmerch.com/yvl-caps/
 # Playboi Carti Hoodie
 https://yvlmerch.com/playboi-carti-hoodies/
+# playboi carti t shirt
+https://yvlmerch.com/playboi-carti-t-shirts/
+# yvl hoodie
+https://yvlmerch.com/yvl-hoodies/
